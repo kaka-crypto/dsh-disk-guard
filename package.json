@@ -16,9 +16,9 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Csy20010708/dsh-disk-guard.git"
+    "url": "git+https://github.com/kaka-crypto/dsh-disk-guard.git"
   },
-  "author": "Csy20010708 <3044166542@qq.com>",
+  "author": "kaka-crypto <kaka-crypto@users.noreply.github.com>",
   "main": "lib/index.js",
   "exports": {
     ".": "./lib/index.js",

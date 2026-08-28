@@ -1,5 +1,5 @@
-url: https://github.com/Csy20010708/dsh-disk-guard
-name: Csy20010708/dsh-disk-guard
+url: https://github.com/kaka-crypto/dsh-disk-guard
+name: kaka-crypto/dsh-disk-guard
 category: tools
 description:
   en: 'Redirects DSH downloads, artifacts, caches and temp files to user-specified drives (auto-picks the largest non-C drive), injects a path-discipline prompt into every session, and ships a disk_guard tool for status and cleanup — keeps the C: drive from filling up.'
