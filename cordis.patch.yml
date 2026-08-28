@@ -1,0 +1,20 @@
+# dsh-disk-guard bundle patch：向 profile 层栈插入本插件。
+# 配置优先级：本文件 config < 外置 configFile（见 config.example.yaml，支持 ~ 与 %VAR%）。
+# 留空 downloadDir/cacheDir 时，插件启动会自动挑选剩余空间最大的非 C 盘
+# （D:\dsh\downloads、D:\dsh\cache 风格）；若所有盘都只剩 C，则落在 DSH home 旁并告警。
+- insert:
+    - id: dsh-disk-guard
+      name: 'dsh-disk-guard'
+      config:
+        enabled: true
+        # downloadDir: 'E:\\dsh\\downloads'   # 取消注释即指定下载目录
+        # cacheDir: 'E:\\dsh\\cache'           # 取消注释即指定缓存目录
+        # configFile: '~/.dsh/disk-guard.yaml'   # 外置配置文件（优先级最高，disk_guard set 会写它）
+        # tempDir: ''                            # 默认 <cacheDir>/tmp
+        # npmCacheDir: ''                        # 默认 <cacheDir>/npm
+        redirectEnv: true
+        writeUserEnvFile: true
+        injectPrompt: true
+        cleanupOnBoot: false
+        maxAgeDays: 7
+        warnC: true
