@@ -1,0 +1,51 @@
+{
+  "name": "dsh-disk-guard",
+  "version": "0.1.0",
+  "description": "磁盘守护：把 DSH 的下载/产物/缓存/临时文件重定向到用户指定目录（默认自动挑剩余空间最大的非 C 盘），向每个会话注入『路径纪律』提示词，并提供 disk_guard 状态/清理/改目录工具——防止 C 盘爆炸。",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "disk",
+    "cache",
+    "download",
+    "temp",
+    "cleanup",
+    "c-drive"
+  ],
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Csy20010708/dsh-disk-guard.git"
+  },
+  "author": "Csy20010708 <3044166542@qq.com>",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/index.js.map",
+    "cordis.patch.yml",
+    "config.example.yaml",
+    "prompts/**",
+    "SKILL.md",
+    "README.md",
+    "scripts/**"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
