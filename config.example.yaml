@@ -1,0 +1,17 @@
+# dsh-disk-guard 外置配置（优先级高于 cordis.patch.yml 里的 config）。
+# 放到比如 ~/.dsh/disk-guard.yaml，并在插件 config 里加：
+#   configFile: '~/.dsh/disk-guard.yaml'
+# 之后用工具 disk_guard set 或手改本文件即可换目录，无需动 patch、无需重启（set 即时生效）。
+
+downloadDir: 'E:\\dsh\\downloads'   # 下载/产物/导出/安装包目录
+cacheDir: 'E:\\dsh\\cache'           # 缓存根目录
+# tempDir: 'E:\\dsh\\cache\\tmp'     # 默认 <cacheDir>/tmp
+# npmCacheDir: 'E:\\dsh\\cache\\npm' # 默认 <cacheDir>/npm
+
+# 以下均为可选开关（默认值同 cordis.patch.yml）：
+# redirectEnv: true          # 设置 TMP/TEMP/TMPDIR/npm_config_cache
+# writeUserEnvFile: true     # 同步追加到 $DSH_HOME/.env（user-env 层）
+# injectPrompt: true         # 每个会话注入路径纪律提示词
+# cleanupOnBoot: false       # 启动时清理过期临时文件
+# maxAgeDays: 7
+# warnC: true
